@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 28 Nov 2026 05:25:01 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:24:16 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-11-29 05:22:39</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-11/2026-11-29_052239.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-11-29_052239.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 05:24:16 +0900</pubDate>
+      <description>おはようございます。11月29日のワールドロボットニュースです。自動車大手トヨタによるロボット事業への巨額投資や、戦場での運用を見据えた人型ロボットの配備計画、さらに海洋インフラを支える水上フィジカルAIの最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-11/2026-11-29_052239.mp3" type="audio/mpeg" length="4071596" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-11/2026-11-29_052239.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:14</itunes:duration>
+      <itunes:summary>おはようございます。11月29日のワールドロボットニュースです。自動車大手トヨタによるロボット事業への巨額投資や、戦場での運用を見据えた人型ロボットの配備計画、さらに海洋インフラを支える水上フィジカルAIの最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-11-28 05:23:10</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-11/2026-11-28_052310.mp3</link>
