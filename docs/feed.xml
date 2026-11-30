@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 30 Nov 2026 05:24:36 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:24:23 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-01 05:22:41</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-01_052241.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-01_052241.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 05:24:23 +0900</pubDate>
+      <description>おはようございます。12月1日のワールドロボットニュースです。鴻蒙（ホンモン）によるフィジカルAI向けOSの発表や、中国による脚式ロボットの輸出管理規制の導入、さらに欧州の製造大手による人型ロボットの実現場テストなど、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-01_052241.mp3" type="audio/mpeg" length="3780140" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-01_052241.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:56</itunes:duration>
+      <itunes:summary>おはようございます。12月1日のワールドロボットニュースです。鴻蒙（ホンモン）によるフィジカルAI向けOSの発表や、中国による脚式ロボットの輸出管理規制の導入、さらに欧州の製造大手による人型ロボットの実現場テストなど、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-11-30 05:22:38</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-11/2026-11-30_052238.mp3</link>
