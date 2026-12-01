@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 01 Dec 2026 05:24:23 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:24:49 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-02 05:23:07</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-02_052307.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-02_052307.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 05:24:49 +0900</pubDate>
+      <description>おはようございます。12月2日のワールドロボットニュースです。フィジカルAIの実用化を左右する自律復帰の重要性や、車輪型モビリティから進む物流現場への実装戦略、さらにロボットインテグレーターを支える新たな汎用制御基盤の登場など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-02_052307.mp3" type="audio/mpeg" length="4772012" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-02_052307.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:58</itunes:duration>
+      <itunes:summary>おはようございます。12月2日のワールドロボットニュースです。フィジカルAIの実用化を左右する自律復帰の重要性や、車輪型モビリティから進む物流現場への実装戦略、さらにロボットインテグレーターを支える新たな汎用制御基盤の登場など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-01 05:22:41</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-01_052241.mp3</link>
