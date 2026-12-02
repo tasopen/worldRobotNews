@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 02 Dec 2026 05:24:49 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:29:24 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-03 01:27:53</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-03_012753.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-03_012753.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 01:29:24 +0900</pubDate>
+      <description>おはようございます。12月3日のワールドロボットニュースです。国内物流施設における人型ロボットの荷役検証開始や、米Agility Robotics（アジリティ・ロボティクス）による大規模な量産構想、さらに産業連盟の結成による社会実装の加速など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-03_012753.mp3" type="audio/mpeg" length="3778988" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-03_012753.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:56</itunes:duration>
+      <itunes:summary>おはようございます。12月3日のワールドロボットニュースです。国内物流施設における人型ロボットの荷役検証開始や、米Agility Robotics（アジリティ・ロボティクス）による大規模な量産構想、さらに産業連盟の結成による社会実装の加速など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-02 05:23:07</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-02_052307.mp3</link>
