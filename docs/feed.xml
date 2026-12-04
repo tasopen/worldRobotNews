@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 04 Dec 2026 05:24:09 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:24:36 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-05 05:22:41</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-05_052241.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-05_052241.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 05:24:36 +0900</pubDate>
+      <description>おはようございます。12月5日のワールドロボットニュースです。フィジカルAIのボトルネックであるデータ不足を解消する新たな収集基盤の登場や、中国EV大手の小鵬（シャオペング）による人型ロボットの価格戦略、さらに米空軍によるヒューマノイド機体の導入契約など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-05_052241.mp3" type="audio/mpeg" length="5081900" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-05_052241.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>05:17</itunes:duration>
+      <itunes:summary>おはようございます。12月5日のワールドロボットニュースです。フィジカルAIのボトルネックであるデータ不足を解消する新たな収集基盤の登場や、中国EV大手の小鵬（シャオペング）による人型ロボットの価格戦略、さらに米空軍によるヒューマノイド機体の導入契約など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-04 05:22:37</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-04_052237.mp3</link>
