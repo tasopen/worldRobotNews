@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 05 Dec 2026 05:24:36 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:24:08 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-06 05:22:34</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-06_052234.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-06_052234.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 05:24:08 +0900</pubDate>
+      <description>おはようございます。12月6日のワールドロボットニュースです。フィジカルAIの学習データ市場に1兆円規模の巨額投資が集まる現状や、オープンソースの機体で開発を加速させる新基盤の登場、さらに米半導体大手インテルが示すロボットの知能分散戦略など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-06_052234.mp3" type="audio/mpeg" length="3661100" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-06_052234.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:48</itunes:duration>
+      <itunes:summary>おはようございます。12月6日のワールドロボットニュースです。フィジカルAIの学習データ市場に1兆円規模の巨額投資が集まる現状や、オープンソースの機体で開発を加速させる新基盤の登場、さらに米半導体大手インテルが示すロボットの知能分散戦略など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-05 05:22:41</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-05_052241.mp3</link>
