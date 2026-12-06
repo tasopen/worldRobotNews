@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 06 Dec 2026 05:24:08 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:24:00 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-07 05:22:37</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-07_052237.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-07_052237.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 05:24:00 +0900</pubDate>
+      <description>おはようございます。12月7日のワールドロボットニュースです。フィジカルAIに最適なロボットハンドの指の数をめぐる最新の技術的考察や、中国XPeng（シャオペング）による人型ロボットの量産計画、さらに機体を支える専用バッテリーの出荷動向など、注目の最新情報をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-07_052237.mp3" type="audio/mpeg" length="3608108" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-07_052237.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:45</itunes:duration>
+      <itunes:summary>おはようございます。12月7日のワールドロボットニュースです。フィジカルAIに最適なロボットハンドの指の数をめぐる最新の技術的考察や、中国XPeng（シャオペング）による人型ロボットの量産計画、さらに機体を支える専用バッテリーの出荷動向など、注目の最新情報をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-06 05:22:34</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-06_052234.mp3</link>
