@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 07 Dec 2026 05:24:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:27:57 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-08 05:26:11</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-08_052611.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-08_052611.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 05:27:57 +0900</pubDate>
+      <description>おはようございます。12月8日のワールドロボットニュースです。フィジカルAIの心臓部を支える関節モジュール企業の大型資金調達や、投資市場から見たロボット産業の現在地、さらに二足歩行機を制御する新型コントローラの動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-08_052611.mp3" type="audio/mpeg" length="3929516" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-08_052611.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:05</itunes:duration>
+      <itunes:summary>おはようございます。12月8日のワールドロボットニュースです。フィジカルAIの心臓部を支える関節モジュール企業の大型資金調達や、投資市場から見たロボット産業の現在地、さらに二足歩行機を制御する新型コントローラの動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-07 05:22:37</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-07_052237.mp3</link>
