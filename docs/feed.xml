@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 08 Dec 2026 05:27:57 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:26:29 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-09 05:24:47</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-09_052447.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-09_052447.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 05:26:29 +0900</pubDate>
+      <description>おはようございます。12月9日のワールドロボットニュースです。アブダビ証券取引所におけるフィジカルAI特化型ETFの上場や、千億パラメータ規模のエッジ推論を見据える次世代ロボット半導体の戦略、さらに半導体製造ラインへの実機導入など、注目の最新情報をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-09_052447.mp3" type="audio/mpeg" length="4229420" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-09_052447.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:24</itunes:duration>
+      <itunes:summary>おはようございます。12月9日のワールドロボットニュースです。アブダビ証券取引所におけるフィジカルAI特化型ETFの上場や、千億パラメータ規模のエッジ推論を見据える次世代ロボット半導体の戦略、さらに半導体製造ラインへの実機導入など、注目の最新情報をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-08 05:26:11</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-08_052611.mp3</link>
