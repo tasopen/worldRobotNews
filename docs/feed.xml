@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 10 Dec 2026 05:24:14 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:24:26 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-11 05:22:42</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-11_052242.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-11_052242.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 05:24:26 +0900</pubDate>
+      <description>おはようございます。12月11日のワールドロボットニュースです。フィジカルAIの本格普及を見据えたソフトバンクの新たな通信戦略や、米AI大手Anthropic（アンスロピック）による人型ロボットへの布石、さらにハードウェアの低価格化とアルゴリズム重視へとシフトする産業構造の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-11_052242.mp3" type="audio/mpeg" length="4077740" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-11_052242.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:14</itunes:duration>
+      <itunes:summary>おはようございます。12月11日のワールドロボットニュースです。フィジカルAIの本格普及を見据えたソフトバンクの新たな通信戦略や、米AI大手Anthropic（アンスロピック）による人型ロボットへの布石、さらにハードウェアの低価格化とアルゴリズム重視へとシフトする産業構造の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-10 05:22:38</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-10_052238.mp3</link>
