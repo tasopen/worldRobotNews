@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 11 Dec 2026 05:24:26 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:24:27 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-12 05:22:36</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-12_052236.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-12_052236.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 05:24:27 +0900</pubDate>
+      <description>おはようございます。12月12日のワールドロボットニュースです。Googleの最新AIによるメルセデス工場での作業実証や、中国における5億元超の大規模導入契約、さらに基盤モデル大手の参入に対するフィジカルAI専業勢の強みなど、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-12_052236.mp3" type="audio/mpeg" length="4860716" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-12_052236.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>05:03</itunes:duration>
+      <itunes:summary>おはようございます。12月12日のワールドロボットニュースです。Googleの最新AIによるメルセデス工場での作業実証や、中国における5億元超の大規模導入契約、さらに基盤モデル大手の参入に対するフィジカルAI専業勢の強みなど、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-11 05:22:42</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-11_052242.mp3</link>
