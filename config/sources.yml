@@ -100,6 +100,10 @@ rss_feeds:
   url: https://www.tmtpost.com/rss.xml
   language: zh
   weight: 1.15
+- name: 钛媒体 (TMTPost)
+  url: https://www.tmtpost.com/feed
+  language: zh
+  weight: 1.2
 selection:
   max_articles: 10
   hours_lookback: 24
