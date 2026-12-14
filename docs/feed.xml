@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 14 Dec 2026 05:24:20 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:24:20 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-15 05:22:33</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-15_052233.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-15_052233.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 05:24:20 +0900</pubDate>
+      <description>おはようございます。12月15日のワールドロボットニュースです。大日本印刷とアトムによる国産ヒューマノイドの社会実装に向けた提携や、ボルボの生産工場で始まった人型ロボットの実戦訓練、さらにAIの頭脳進化がもたらす機体需要の拡大など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-15_052233.mp3" type="audio/mpeg" length="4316204" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-15_052233.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:29</itunes:duration>
+      <itunes:summary>おはようございます。12月15日のワールドロボットニュースです。大日本印刷とアトムによる国産ヒューマノイドの社会実装に向けた提携や、ボルボの生産工場で始まった人型ロボットの実戦訓練、さらにAIの頭脳進化がもたらす機体需要の拡大など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-14 05:22:39</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-14_052239.mp3</link>
