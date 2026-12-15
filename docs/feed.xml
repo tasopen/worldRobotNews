@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 15 Dec 2026 05:24:20 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:10:42 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-16 00:09:12</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-16_000912.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-16_000912.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 00:10:42 +0900</pubDate>
+      <description>おはようございます。12月16日のワールドロボットニュースです。自動車部品大手のスマート工場で始まった産業用フィジカルAIロボット100台の本格導入や、トヨタ自動車が明かした40万台規模のロボティクス戦略、さらに電源オフでも姿勢を保つ韓国発の新型ヒューマノイドなど、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-16_000912.mp3" type="audio/mpeg" length="4042028" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-16_000912.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:12</itunes:duration>
+      <itunes:summary>おはようございます。12月16日のワールドロボットニュースです。自動車部品大手のスマート工場で始まった産業用フィジカルAIロボット100台の本格導入や、トヨタ自動車が明かした40万台規模のロボティクス戦略、さらに電源オフでも姿勢を保つ韓国発の新型ヒューマノイドなど、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-15 05:22:33</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-15_052233.mp3</link>
