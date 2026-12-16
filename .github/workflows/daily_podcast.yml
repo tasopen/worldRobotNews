@@ -4,7 +4,7 @@ on:
   schedule:
     # 保険実行: UTC 20:52 = 翌 05:52 JST
     # 主系は cron-job.org の workflow_dispatch（05:22 JST）。
-    # GitHub の schedule は大幅に遅延するため、あくまで保険として残す。
+    # GitHub の schedule は大幅遅延する。深夜到着分は時刻ガードで skip する。
     - cron: '52 20 * * *'
   workflow_dispatch:  # 手動実行可能
 
@@ -30,6 +30,16 @@ jobs:
         id: guard
         run: |
           TODAY=$(TZ=Asia/Tokyo date +%Y-%m-%d)
+          NOW_HM=$(TZ=Asia/Tokyo date +%H%M)
+
+          # GitHub の schedule は大幅遅延する。05:30 JST より前に届いた
+          # schedule は前日分の遅延到着とみなし、当日分は主系 dispatch に任せる。
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$((10#$NOW_HM))" -lt 530 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "[guard] scheduled run arrived before 05:30 JST (${NOW_HM}) - skipping"
+            exit 0
+          fi
+
           if grep -q "ニュース ${TODAY}" docs/feed.xml; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "[guard] episode for ${TODAY} already exists - skipping"
