@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 16 Dec 2026 00:10:42 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:24:29 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-17 05:22:49</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-17_052249.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-17_052249.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 05:24:29 +0900</pubDate>
+      <description>おはようございます。12月17日のワールドロボットニュースです。本体カメラのみで超高速の卓球ラリーを実現した最新ヒューマノイドや、2029年に向けた月面フィジカルAI探査構想、さらに人型ロボット部品の受注拡大が牽引するサプライチェーンの最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-17_052249.mp3" type="audio/mpeg" length="3805868" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-17_052249.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:57</itunes:duration>
+      <itunes:summary>おはようございます。12月17日のワールドロボットニュースです。本体カメラのみで超高速の卓球ラリーを実現した最新ヒューマノイドや、2029年に向けた月面フィジカルAI探査構想、さらに人型ロボット部品の受注拡大が牽引するサプライチェーンの最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-16 00:09:12</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-16_000912.mp3</link>
