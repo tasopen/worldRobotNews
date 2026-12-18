@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 18 Dec 2026 05:24:53 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:24:43 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-19 05:22:54</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-19_052254.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-19_052254.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 05:24:43 +0900</pubDate>
+      <description>おはようございます。12月19日のワールドロボットニュースです。中国政府9部門による人型ロボット産業規格の策定や、エディオンなんば本店で始まる実店舗での接客実証、さらに韓国LG（エルジー）とソウル大学による先端研究室の設立構想など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-19_052254.mp3" type="audio/mpeg" length="6598316" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-19_052254.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>06:52</itunes:duration>
+      <itunes:summary>おはようございます。12月19日のワールドロボットニュースです。中国政府9部門による人型ロボット産業規格の策定や、エディオンなんば本店で始まる実店舗での接客実証、さらに韓国LG（エルジー）とソウル大学による先端研究室の設立構想など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-18 05:22:38</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-18_052238.mp3</link>
