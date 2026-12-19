@@ -193,21 +193,37 @@ def _prepare_tts_script(script: str, meta: dict) -> str:
     return _sanitize_text_for_tts(script)
 
 
-def _build_tts_prompt(request_id: str, persona_instruction: str, clean_script: str) -> str:
-    """TTS API に送信する完全なプロンプトを リクエストID 付きで組み立てる。"""
-    return f"[request_id={request_id}]\n{persona_instruction}{clean_script}"
+def _build_tts_contents(clean_script: str, tts_style: str) -> list[types.Part]:
+    """台本だけを text に渡し、ペルソナは speech_metadata.style で指定する。"""
+    return [
+        types.Part(
+            text=clean_script,
+            speech_metadata=types.SpeechMetadata(style=tts_style),
+        )
+    ]
 
 
-def _format_tts_prompt_block(tts_prompt: str, request_id: str) -> str:
-    """コンソール出力用に、送信プロンプトをそのまま囲んだブロックを組み立てる。
+def _load_tts_style(meta: dict) -> str:
+    """config から tts_style を読み出す。空なら明確に失敗させる。"""
+    tts_style = str(meta.get("tts_style", "") or "").strip()
+    if not tts_style:
+        raise ValueError(
+            "config/podcast_meta.yml に tts_style が設定されていません。"
+            " ペルソナ指示は speech_metadata.style で渡すため必須です。"
+        )
+    return tts_style
+
+
+def _format_tts_prompt_block(script_text: str, request_id: str) -> str:
+    """コンソール出力用に、送信台本をそのまま囲んだブロックを組み立てる。
 
     TTS の不具合を後から追跡できるよう、実際に API へ送った文字列を
     加工せずに出力する（区切り行のみ付加する）。
     """
     return (
-        f"[voice] TTS prompt (request_id={request_id}, chars={len(tts_prompt)}):\n"
+        f"[voice] TTS prompt (request_id={request_id}, chars={len(script_text)}):\n"
         "----- TTS PROMPT BEGIN -----\n"
-        f"{tts_prompt}\n"
+        f"{script_text}\n"
         "----- TTS PROMPT END -----"
     )
 
@@ -217,16 +233,10 @@ def synthesize(script: str, output_path: str, meta_path: str = "config/podcast_m
     meta = _load_meta(meta_path)
     tts_model = meta.get("tts_model", "gemini-3.8-flash-lite-tts")
     voice_name = meta.get("voice", "Kore")
-    title = meta.get("title", "ニュース")
-    category = meta.get("category", "Technology")
-    short_title = meta.get("short_title", title)
     log_tts_input = bool(meta.get("log_tts_input", False))
+    tts_style = _load_tts_style(meta)
     api_key = os.environ["GEMINI_API_KEY"]
 
-    persona_instruction = meta.get(
-        "persona_instruction",
-        "指示: {short_title} の明るく情熱的なラジオパーソナリティとして、はつらつと感情を込めて日本語で読み上げてください。指示内容は読み上げず、以下の台本部分のみを音声にしてください。\n\n---\n台本:\n",
-    ).format(title=title, category=category, short_title=short_title)
     client = genai.Client(
         api_key=api_key,
         http_options=types.HttpOptions(
@@ -258,23 +268,24 @@ def synthesize(script: str, output_path: str, meta_path: str = "config/podcast_m
         attempt_started = time.perf_counter()
         print(f"[voice] API START attempt={attempt}", flush=True)
         try:
-            # リクエストごとに一意のIDを persona_instruction 内に含めることで、
-            # 同一台本テキストでもリクエスト全体の一意性を保証し、
-            # API側のキャッシュ/重複検出による400エラーを回避する。
-            # persona_instruction は「読み上げないで」と指示されている部分なので、
-            # このIDが音声として出力されることはない。
+            # request_id はログ相関用にローカル生成するだけ（text には入れない）。
+            # 台本は逐語の text、話し方の指示は speech_metadata.style で渡す。
             request_id = uuid.uuid4().hex[:12]
             last_request_id = request_id
-            tts_prompt = _build_tts_prompt(request_id, persona_instruction, clean_script)
-            # 実際に送信するプロンプトをそのままコンソールへ出す（TTS 不具合の事後調査用）
+            contents = _build_tts_contents(clean_script, tts_style)
+            # 実際に送信する台本をそのままコンソールへ出す（TTS 不具合の事後調査用）
             # config/podcast_meta.yml の log_tts_input: true のときのみ出力する
             if log_tts_input:
-                print(_format_tts_prompt_block(tts_prompt, request_id), flush=True)
+                print(
+                    f"[voice] TTS style (request_id={request_id}, chars={len(tts_style)}): {tts_style}",
+                    flush=True,
+                )
+                print(_format_tts_prompt_block(clean_script, request_id), flush=True)
             if debug:
-                # 実際に送信される完全なプロンプトをファイルに保存する（試行ごと）
+                # 実際に送信される style と台本をファイルに保存する（試行ごと）
                 debug_prompt_path = output_path + ".tts_prompt.txt"
                 with open(debug_prompt_path, "w", encoding="utf-8") as f:
-                    f.write(tts_prompt)
+                    f.write(f"style: {tts_style}\n{clean_script}")
                 print(
                     f"[voice][debug] Full TTS prompt saved: {debug_prompt_path} "
                     f"(request_id={request_id})",
@@ -282,7 +293,7 @@ def synthesize(script: str, output_path: str, meta_path: str = "config/podcast_m
                 )
             response = client.models.generate_content(
                 model=tts_model,
-                contents=tts_prompt,
+                contents=contents,
                 config=types.GenerateContentConfig(
                     response_modalities=["AUDIO"],
                     safety_settings=[

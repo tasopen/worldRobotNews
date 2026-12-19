@@ -2,15 +2,17 @@
 """既存エピソードの SRT から MP3 を再生成するスクリプト
 
 使い方:
-  python scripts/regenerate_episode.py docs/episodes/2026-10-26_063250.srt
+  uv run python scripts/regenerate_episode.py docs/episodes/2026-10-26_063250.srt [--no-announcements] [--date YYYY-MM-DD]
+  （venv を有効化済みなら python scripts/regenerate_episode.py ... でも可）
 
 やること:
   1. SRT から各セグメントのテキストを抽出
-  2. 文字列置換（TEXT_OVERRIDES）を適用
-  3. セグメントごとに TTS 再合成（WAV）
-  4. 言語チェック（Gemini）で日本語以外を検出したら該当セグメントを再試行
-  5. 結合して MP3 を上書き、SRT のタイムスタンプを再計算して上書き
-  6. feed.xml の enclosure length / itunes:duration を更新
+  2. announcements.yml に当日分があれば先頭へ追加
+  3. 文字列置換（TEXT_OVERRIDES）を適用
+  4. セグメントごとに TTS 再合成（WAV）
+  5. 言語チェック（Gemini）で日本語以外を検出したら該当セグメントを再試行
+  6. 結合して MP3 を上書き、SRT のタイムスタンプを再計算して上書き
+  7. feed.xml の enclosure length / itunes:duration を更新
      （guid / pubDate / ファイル名は変えないため、ポッドキャストクライアントは
        同一エピソードとして修正済み MP3 を再ダウンロードできる）
 
@@ -24,10 +26,12 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from datetime import date, datetime, timedelta, timezone
 from xml.etree import ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from agents.announcements import announcement_texts_for_today  # noqa: E402
 from agents.voice import (  # noqa: E402
     _convert_wav_to_mp3,
     _wav_exact_duration_ms,
@@ -38,16 +42,36 @@ from agents.voice_concat import concat_wav  # noqa: E402
 from scripts.run_pipeline import _write_srt  # noqa: E402
 
 ITUNES_NS = "http://www.itunes.com/dtds/podcast-1.0.dtd"
+_JST = timezone(timedelta(hours=9))
 
 # セグメント番号（1始まり）ごとの文字列置換。
 # 10/26 第7セグメントは TTS が英語化したため、文頭の英字表記をカタカナへ
 # 変えて日本語読み上げを誘導する。
+# announcements.yml で先頭にメッセージを追加した場合は、元の SRT の先頭が
+# 2 番目になるためキーを 1 ずつ足す必要がある。
 TEXT_OVERRIDES: dict[int, list[tuple[str, str]]] = {
     7: [("The Guardian", "ガーディアン")],
 }
 
 # 言語チェックで日本語以外と判定された場合のセグメント再試行回数
 MAX_LANGUAGE_RETRIES = 3
+
+
+def episode_date(srt_path: str) -> date:
+    """SRT ファイル名からエピソードの日付（JST）を求める。
+
+    命名規則は YYYY-MM-DD_HHMMSS.srt。日付として解釈できない場合は、
+    announcements.yml の当日分を使用する既定動作に合わせて今日を返す。
+    """
+    name = os.path.basename(srt_path)[:-4]
+    try:
+        return datetime.strptime(name[:10], "%Y-%m-%d").date()
+    except ValueError:
+        print(
+            f"[regen] WARNING: SRTファイル名から日付を解釈できません: {name}。"
+            "今日のアナウンスを使用します。"
+        )
+        return datetime.now(_JST).date()
 
 
 def parse_srt(srt_path: str) -> list[str]:
@@ -71,6 +95,12 @@ def apply_overrides(seg_no: int, text: str) -> str:
         if old in text:
             text = text.replace(old, new)
             print(f"[regen] seg {seg_no}: '{old}' -> '{new}'")
+        else:
+            print(
+                f"[regen] NOTE: seg {seg_no} の置換対象 '{old}' が見つかりません。"
+                "announcements.yml で先頭にメッセージが追加された場合、"
+                "TEXT_OVERRIDES のセグメント番号がずれています。"
+            )
     return text
 
 
@@ -166,10 +196,47 @@ def update_feed_entry(feed_path: str, mp3_path: str) -> None:
 
 
 def main() -> None:
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    debug = "--debug" in sys.argv
+    debug = False
+    include_announcements = True
+    episode_day: date | None = None
+    args: list[str] = []
+
+    # オプションと位置引数をまとめて解釈する。
+    raw = sys.argv[1:]
+    i = 0
+    while i < len(raw):
+        a = raw[i]
+        if a == "--debug":
+            debug = True
+        elif a == "--no-announcements":
+            include_announcements = False
+        elif a == "--date":
+            if i + 1 >= len(raw):
+                print("--date には YYYY-MM-DD を指定してください。")
+                sys.exit(1)
+            value = raw[i + 1]
+            try:
+                episode_day = date.fromisoformat(value)
+            except ValueError as e:
+                print(f"--date の値が不正です: {value} ({e})")
+                sys.exit(1)
+            i += 1
+        elif a.startswith("--"):
+            print(f"不明なオプションです: {a}")
+            print(
+                "使い方: python scripts/regenerate_episode.py <episode.srt> "
+                "[--no-announcements] [--date YYYY-MM-DD] [--debug]"
+            )
+            sys.exit(1)
+        else:
+            args.append(a)
+        i += 1
+
     if len(args) != 1:
-        print("使い方: python scripts/regenerate_episode.py <episode.srt> [--debug]")
+        print(
+            "使い方: python scripts/regenerate_episode.py <episode.srt> "
+            "[--no-announcements] [--date YYYY-MM-DD] [--debug]"
+        )
         sys.exit(1)
 
     srt_path = args[0]
@@ -177,12 +244,19 @@ def main() -> None:
         print(f"SRT が見つかりません: {srt_path}")
         sys.exit(1)
     mp3_path = srt_path[:-4] + ".mp3"
-    if not os.path.exists(mp3_path):
-        print(f"対応する MP3 が見つかりません: {mp3_path}")
-        sys.exit(1)
     feed_path = "docs/feed.xml"
 
     original_texts = parse_srt(srt_path)
+    if include_announcements:
+        day = episode_day or episode_date(srt_path)
+        announcements = announcement_texts_for_today(day=day)
+        if announcements:
+            print(
+                f"[regen] adding {len(announcements)} announcement(s) "
+                f"for {day.isoformat()}"
+            )
+            original_texts = announcements + original_texts
+
     texts = [apply_overrides(i + 1, t) for i, t in enumerate(original_texts)]
     total = len(texts)
     print(f"[regen] {srt_path}: {total} segments -> {mp3_path}")
@@ -217,7 +291,7 @@ def main() -> None:
             for i, dur in enumerate(durations):
                 lang = check_language(mp3_path, pos, pos + dur)
                 print(f"[regen] seg {i + 1} language: {lang}")
-                if "japanese" not in lang.lower():
+                if "japanese" not in lang.lower() and "日本語" not in lang:
                     bad.append(i + 1)
                 pos += dur
             if not bad:
