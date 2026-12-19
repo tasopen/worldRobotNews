@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 19 Dec 2026 05:24:43 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:24:35 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-20 05:22:44</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-20_052244.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-20_052244.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:24:35 +0900</pubDate>
+      <description>おはようございます。12月20日のワールドロボットニュースです。最先端AIでも鍵の挿入成功率がゼロという物理接触の壁や、インドで開発された新型ヒューマノイド「TAARA（ターラ）」の登場、さらにフィジカルAIの供給過剰懸念を巡る専門家の分析など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-20_052244.mp3" type="audio/mpeg" length="4460204" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-20_052244.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:38</itunes:duration>
+      <itunes:summary>おはようございます。12月20日のワールドロボットニュースです。最先端AIでも鍵の挿入成功率がゼロという物理接触の壁や、インドで開発された新型ヒューマノイド「TAARA（ターラ）」の登場、さらにフィジカルAIの供給過剰懸念を巡る専門家の分析など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-19 05:22:54</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-19_052254.mp3</link>
