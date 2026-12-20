@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 20 Dec 2026 05:24:35 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:24:30 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-21 05:22:43</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-21_052243.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-21_052243.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 05:24:30 +0900</pubDate>
+      <description>おはようございます。12月21日のワールドロボットニュースです。UBTECH（ユービーテック）による自己進化型フレームワークの発表や、産業用フィジカルAIの実証完了に向けた見通し、さらに部品産業の収益化タイムラグに関する最新の市場分析などをお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-21_052243.mp3" type="audio/mpeg" length="4674092" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-21_052243.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:52</itunes:duration>
+      <itunes:summary>おはようございます。12月21日のワールドロボットニュースです。UBTECH（ユービーテック）による自己進化型フレームワークの発表や、産業用フィジカルAIの実証完了に向けた見通し、さらに部品産業の収益化タイムラグに関する最新の市場分析などをお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-20 05:22:44</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-20_052244.mp3</link>
