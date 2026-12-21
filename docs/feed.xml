@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 21 Dec 2026 05:24:30 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:24:34 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-22 05:22:52</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-22_052252.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-22_052252.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 05:24:34 +0900</pubDate>
+      <description>おはようございます。12月22日のワールドロボットニュースです。間違いを自ら修正する米国の新型ロボット基盤モデルや、人型ロボットの身体構造を変革する球状関節の可能性、さらに過酷な海中作業へ挑む海洋フィジカルAIの動向などをお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-22_052252.mp3" type="audio/mpeg" length="5018156" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-22_052252.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>05:13</itunes:duration>
+      <itunes:summary>おはようございます。12月22日のワールドロボットニュースです。間違いを自ら修正する米国の新型ロボット基盤モデルや、人型ロボットの身体構造を変革する球状関節の可能性、さらに過酷な海中作業へ挑む海洋フィジカルAIの動向などをお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-21 05:22:43</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-21_052243.mp3</link>
