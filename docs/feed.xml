@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 24 Dec 2026 05:25:37 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:24:34 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-25 05:22:38</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-25_052238.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-25_052238.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 05:24:34 +0900</pubDate>
+      <description>おはようございます。12月25日のワールドロボットニュースです。半導体大手ルネサスと新興企業による人型ロボット共同開発や、建設内装を自動化するヒューマノイド実証、さらに車載市場を超える規模が期待されるロボット半導体の最新展望をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-25_052238.mp3" type="audio/mpeg" length="5019692" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-25_052238.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>05:13</itunes:duration>
+      <itunes:summary>おはようございます。12月25日のワールドロボットニュースです。半導体大手ルネサスと新興企業による人型ロボット共同開発や、建設内装を自動化するヒューマノイド実証、さらに車載市場を超える規模が期待されるロボット半導体の最新展望をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-24 05:22:40</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-24_052240.mp3</link>
