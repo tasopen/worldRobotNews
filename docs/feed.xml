@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 26 Dec 2026 05:24:41 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:24:22 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-27 05:22:41</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-27_052241.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-27_052241.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 05:24:22 +0900</pubDate>
+      <description>おはようございます。12月27日のワールドロボットニュースです。中国の人型ロボット年間出荷量が世界シェアの9割を突破する見通しや、EV大手Xpeng（シャオペン）による1000人規模のロボット量産体制構築、さらに100台の知能機械が練り歩くテーマパーク実証など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-27_052241.mp3" type="audio/mpeg" length="4126892" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-27_052241.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:17</itunes:duration>
+      <itunes:summary>おはようございます。12月27日のワールドロボットニュースです。中国の人型ロボット年間出荷量が世界シェアの9割を突破する見通しや、EV大手Xpeng（シャオペン）による1000人規模のロボット量産体制構築、さらに100台の知能機械が練り歩くテーマパーク実証など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-26 05:23:15</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-26_052315.mp3</link>
