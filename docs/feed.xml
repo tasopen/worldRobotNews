@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 27 Dec 2026 05:24:22 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:24:25 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-28 05:22:40</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-28_052240.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-28_052240.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 05:24:25 +0900</pubDate>
+      <description>おはようございます。12月28日のワールドロボットニュースです。BMW（ビーエムダブリュー）工場における人型ロボット試験の節目や、韓国サムスンの首脳陣によるロボティクス戦略の策定、さらに2027年の本格配備に向けた量産前夜の課題など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-28_052240.mp3" type="audio/mpeg" length="4476716" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-28_052240.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:39</itunes:duration>
+      <itunes:summary>おはようございます。12月28日のワールドロボットニュースです。BMW（ビーエムダブリュー）工場における人型ロボット試験の節目や、韓国サムスンの首脳陣によるロボティクス戦略の策定、さらに2027年の本格配備に向けた量産前夜の課題など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-27 05:22:41</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-27_052241.mp3</link>
