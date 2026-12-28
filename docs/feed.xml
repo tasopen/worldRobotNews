@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 28 Dec 2026 05:24:25 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:24:32 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-29 05:23:00</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-29_052300.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-29_052300.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 05:24:32 +0900</pubDate>
+      <description>おはようございます。12月29日のワールドロボットニュースです。UBTECH（ユービーテック）が手掛ける世界初のフィジカルAIカフェの常態化運営開始や、コードで物理世界を記述するスタートアップMirroS（ミラーエス）による1億ドル超の資金調達、さらにBYDによる先端チップ企業への巨額出資とフィジカルAI拡大など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-29_052300.mp3" type="audio/mpeg" length="4288172" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-29_052300.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:27</itunes:duration>
+      <itunes:summary>おはようございます。12月29日のワールドロボットニュースです。UBTECH（ユービーテック）が手掛ける世界初のフィジカルAIカフェの常態化運営開始や、コードで物理世界を記述するスタートアップMirroS（ミラーエス）による1億ドル超の資金調達、さらにBYDによる先端チップ企業への巨額出資とフィジカルAI拡大など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-28 05:22:40</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-28_052240.mp3</link>
