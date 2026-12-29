@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 29 Dec 2026 05:24:32 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:24:24 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-30 05:22:41</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-30_052241.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-30_052241.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 05:24:24 +0900</pubDate>
+      <description>おはようございます。12月30日のワールドロボットニュースです。米Physical Intelligence（フィジカル・インテリジェンス）による評価額206億ドルの巨額調達や、電気自動車大手Xpeng（シャオペン）CEOが語るロボット事業の驚くべき収益性予測、さらに産業用ロボット重鎮の川崎重工が示すヒューマノイドの現実的な役割など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-30_052241.mp3" type="audio/mpeg" length="4914860" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-30_052241.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>05:07</itunes:duration>
+      <itunes:summary>おはようございます。12月30日のワールドロボットニュースです。米Physical Intelligence（フィジカル・インテリジェンス）による評価額206億ドルの巨額調達や、電気自動車大手Xpeng（シャオペン）CEOが語るロボット事業の驚くべき収益性予測、さらに産業用ロボット重鎮の川崎重工が示すヒューマノイドの現実的な役割など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-29 05:23:00</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-29_052300.mp3</link>
