@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 30 Dec 2026 05:24:24 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:24:13 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2026-12-31 05:22:39</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-31_052239.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2026-12-31_052239.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 05:24:13 +0900</pubDate>
+      <description>おはようございます。12月31日のワールドロボットニュースです。LiDAR（ライダー）大手のRoboSense（ロボセンス）による超小型空間カメラの発表や、Xiaomi（シャオミ）が放つ汎用ロボット基盤モデルのオープンソース化、さらにロボットの大脳開発を巡る巨額投資の潮流など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-31_052239.mp3" type="audio/mpeg" length="4623788" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-31_052239.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:48</itunes:duration>
+      <itunes:summary>おはようございます。12月31日のワールドロボットニュースです。LiDAR（ライダー）大手のRoboSense（ロボセンス）による超小型空間カメラの発表や、Xiaomi（シャオミ）が放つ汎用ロボット基盤モデルのオープンソース化、さらにロボットの大脳開発を巡る巨額投資の潮流など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2026-12-30 05:22:41</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2026-12/2026-12-30_052241.mp3</link>
