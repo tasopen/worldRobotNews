@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 01 Jan 2027 05:24:49 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:24:50 +0900</lastBuildDate>
+    <item>
+      <title>ワールドロボットニュース 2027-01-02 05:22:52</title>
+      <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2027-01/2027-01-02_052252.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/worldRobotNews/episodes/2027-01-02_052252.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 05:24:50 +0900</pubDate>
+      <description>おはようございます。1月2日のワールドロボットニュースです。テスラによる量産仕様の人型ロボットOptimus Gen 3（オプティマス・ジェンスリー）の自律動作公開や、アルゴリズム大手によるフィジカルAI向け視覚エンジンの量産納入、さらに現場の受容性を浮き彫りにする最新調査など、注目の最新動向をお伝えします。</description>
+      <enclosure url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2027-01/2027-01-02_052252.mp3" type="audio/mpeg" length="3944492" />
+      <podcast:transcript url="https://github.com/tasopen/worldRobotNews/releases/download/episodes-2027-01/2027-01-02_052252.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:06</itunes:duration>
+      <itunes:summary>おはようございます。1月2日のワールドロボットニュースです。テスラによる量産仕様の人型ロボットOptimus Gen 3（オプティマス・ジェンスリー）の自律動作公開や、アルゴリズム大手によるフィジカルAI向け視覚エンジンの量産納入、さらに現場の受容性を浮き彫りにする最新調査など、注目の最新動向をお伝えします。</itunes:summary>
+    </item>
     <item>
       <title>ワールドロボットニュース 2027-01-01 05:22:39</title>
       <link>https://github.com/tasopen/worldRobotNews/releases/download/episodes-2027-01/2027-01-01_052239.mp3</link>
